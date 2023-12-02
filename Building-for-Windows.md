@@ -125,7 +125,7 @@ To clean the build directory, run `scons` with the same configuration flags (see
 - Description: The type of binary to create.
 - Example: `scons build_type=application`
 - Default: `application`
-- Options: `application` for a program to run or `staticlib` for a zip file containing a static library and header files containing
+- Options: `application` for a program to run or `staticlib` for a zip file containing a static library and header files
 
 #### <ins>Extra Suffix</ins>
 
