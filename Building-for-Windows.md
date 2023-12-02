@@ -139,7 +139,7 @@ To clean the build directory, run `scons` with the same configuration flags (see
 - Description: Override the default renderer to use when starting RCalc.
 - Example: `scons default_renderer=imgui`
 - Default: The enabled renderer with the highest priority (the ImGui renderer has priority 10, and the Terminal renderer has priority 1).
-- Options: Any enabled renderer.
+- Options: Any enabled renderer (from `imgui` or `terminal`)
 
 #### <ins>GPerf Path</ins>
 
