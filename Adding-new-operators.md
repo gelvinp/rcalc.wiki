@@ -49,6 +49,7 @@ Let's break down this example line by line.
 
 `arg0` is the name of our first parameter into the function.
 
+> [!NOTE]  
 > When evaluated at build time, this entire line becomes:
 >
 > `Result<Value> OP1_Int_Half(Int arg0) {`
@@ -57,10 +58,12 @@ Let's break down this example line by line.
 
 `return Ok(Value(arg0 / 2.0));` is the actual meat of our implementation. First we create a new `Value` with our given parameter divided by 2, then we wrap it in the `Ok` variant of `Result<>`.
 
+> [!NOTE]  
 > If this implementation wanted to report an error to the user instead, we would return the `Err` variant, which contains a reason and a message. For example, `return Err(ERR_INVALID_PARAM, "Half won't operate on unlucky numbers!");`
 
 `RCALC_FMT_1(Half, arg0)` is an operator format declaration. Much like the operator declaration, the '1' specifies the number of parameters, `Half` is the name of the operator, and `arg0` is the name of our first parameter.
 
+> [!NOTE]  
 > Each operator is required to define a format function that uses the given input(s) to compose a representation of the operation. For example, the factorial of five is represented in RCalc as `5!` (the formatted input) on the left side of the screen, and `120` (the answer) on the right side. This function is what is defined with the operator format declaration, which is a macro. In this example, it evaluates to:
 >
 > `std::shared_ptr<RCalc::Displayable> OP_FormatInput_Half(const StackItem& arg0)`
@@ -69,6 +72,7 @@ Let's break down this example line by line.
 
 `return create_displayables_from("half(", arg0.p_input, ")");` handles the creation of our `Displayable` linked list. We can call `create_displayables_from` with any combination of const string literals, std::strings, `Values` (though we won't do this often here), and other `Displayable`s.
 
+> [!NOTE]  
 > Notice how our second argument to `create_displayables_from` is `arg0.p_input`, the `Displayable` list of our parameter. This is acceptable since we wrap our input in const char parenthesis, however other operators like *Fact* do not take this approach.
 > 
 > In order to ensure that the factorial of `2 + 3` is rendered as `(2 + 3)!` instead of `2 + 3!` (a very different meaning), *Fact*'s format function looks like this: `create_displayables_from(arg.get_input_formatted(), "!")`.
