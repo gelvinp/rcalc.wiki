@@ -243,7 +243,7 @@ By using a stack ref in our operator, we are able to operate on the entire stack
 
 ### Metadata Block
 
-```c++
+```
 // @RCalcOperator
 // Description: Operator description.
 // Category: Operator category name.
