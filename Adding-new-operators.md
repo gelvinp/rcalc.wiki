@@ -32,7 +32,7 @@ Here I've placed the definition for our 'Half' operator in a file called `half.i
 
 > [!IMPORTANT]  
 > Notice how there are no `#include` statements at the top of this file.
-> As the `.inc` extension might give away, these files are not compiled directory, but are instead included in the much larger `app/operators/operators.gen.cpp`.
+> As the `.inc` extension might give away, these files are not compiled directly, but are instead included in the much larger `app/operators/operators.gen.cpp`.
 > Everything in the `.inc` files will end up inside the `RCalc::Operators` namespace. As such, any files `#include`d here will almost certainly cause problems. Please see [here](#requires) for instructions to request top-level `#include`s from the build system.
 
 Let's break down this example line by line.
@@ -265,6 +265,7 @@ By using a stack ref in our operator, we are able to operate on the entire stack
 
 #### Category
   - Name of the category the operator belongs to, used to group operators together in the generated help text.
+  - This name will be displayed in-app as `<category_name> Operators`, e.g. `Vector Operators`.
   - Optional, if omitted the operator will be placed in the general "uncategorized" category.
   - Only needs to be provided once per operator, not for each implementation.
   - If provided multiple times, whichever statement is parsed *first* by the buildsystem will be used.
