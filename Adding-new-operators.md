@@ -228,21 +228,21 @@ By using a stack ref in our operator, we are able to operate on the entire stack
 #### <ins>Standard</ins>
 
 `RCALC_OP_<param_count>(<op_name>, <param_types>..., <param_fn_names>...)`
-  - Parameters: `<param0_type> <param0_name>, ..., <paramN_type> <paramN_name>`
+  - Parameters: `<param0_type> <param0_fn_name>, ..., <paramN_type> <paramN_fn_name>`
   - Expected return value: `Result<Value>`
 
 `RCALC_FMT_<param_count>(<op_name>, <param_fn_names>...)`
-  - Parameters: `const StackItem& <param0_name>, ... const StackItem& <paramN_name>`
+  - Parameters: `const StackItem& <param0_fn_name>, ... const StackItem& <paramN_fn_name>`
   - Expected return value: `std::shared_ptr<Displayable>`
 
 #### <ins>Stack Ref</ins>
 
 `RCALC_OP_<param_count>_S(<op_name>, <param_types>..., <param_fn_names>...)`
-  - Parameters: `RPNStack& stack, <param0_type> <param0_name>, ..., <paramN_type> <paramN_name>`
+  - Parameters: `RPNStack& stack, <param0_type> <param0_fn_name>, ..., <paramN_fn_type> <paramN_name>`
   - Expected return value: `Result<Value>`
 
 `RCALC_FMT_<param_count>_S(<op_name>, <param_fn_names>...)`
-  - Parameters: `RPNStack& stack, const StackItem& <param0_name>, ... const StackItem& <paramN_name>`
+  - Parameters: `RPNStack& stack, const StackItem& <param0_fn_name>, ... const StackItem& <paramN_fn_name>`
   - Expected return value: `std::shared_ptr<Displayable>`
 
 ### Metadata Block
