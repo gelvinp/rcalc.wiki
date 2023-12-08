@@ -2,11 +2,11 @@
 
 [Jump to the quick reference guide](#quick-reference-guide)
 
-RCalc operator system is incredibly flexible, and makes it easy
+RCalc's operator system is incredibly flexible, and makes it easy
 to implement operators that can accept any of its ten different types
 and manipulate the stack, while greatly assisting with the burden of
 type checking and error handling. To accomplish this, operators are
-implemented in a DSL-like subset of C++. Then, the python buildsystem parses these operator definitions and generates the >10,000 lines of C++ glue code needed to bring the system to life.
+implemented in a light DSL-like wrapper around C++. Then, the python buildsystem parses these operator definitions and generates the >10,000 lines of C++ glue code needed to bring the system to life.
 
 Operators in RCalc are functions that take "concrete types" as parameters, and return `Value` types as results. RCalc supports ten different concrete types: Int, BigInt, Real, Vec2, Vec3, Vec4, Mat2, Mat3, Mat4, and Unit; meanwhile `Value` is the core type contained inside the RPN Stack which wraps the concrete type and is the expected return type for all of our operators.
 
@@ -33,13 +33,13 @@ Here I've placed the definition for our 'Half' operator in a file called `half.i
 > [!IMPORTANT]  
 > Notice how there are no `#include` statements at the top of this file.
 > As the `.inc` extension might give away, these files are not compiled directly, but are instead included in the much larger `app/operators/operators.gen.cpp`.
-> Everything in the `.inc` files will end up inside the `RCalc::Operators` namespace. As such, any files `#include`d here will almost certainly cause problems. Please see [here](#requires) for instructions to request top-level `#include`s from the build system.
+> Everything in the `.inc` files will end up inside the `RCalc::Operators` namespace. As such, any files `#include`d here will almost certainly cause problems. Please see [here](#requires) for details on to request top-level `#include`s from the build system.
 
 Let's break down this example line by line.
 
 `// @RCalcOperator` announces the start of a metadata block. The block comprises comments describing an operator, and ends with the operator declaration of the operator being described.
 
-`// Description: Halves the given value.` gives a description to our operator, which will appear on the built-in help page. Every operator is required to have a description to appear, and not including one is a build-time error.
+`// Description: Halves the given value.` gives a description to our operator, which will appear on the built-in help page. Every operator is required to have a description, and not including one is a build-time error.
 
 `RCALC_OP_1` , the operator declaration, is a macro which expands into a function definition. Here the '1' at the end specifies the number of parameters this operator will take. (This can be anywhere between 0 and 10).
 
@@ -260,7 +260,7 @@ By using a stack ref in our operator, we are able to operate on the entire stack
 
 #### Description
   - Written description of operator, will be used to generate help text.
-  - Only needs to be provided once per operator, not for each implementation.
+  - Required, only needs to be provided once per operator, not for each implementation.
   - If provided multiple times, whichever statement is parsed *first* by the buildsystem will be used.
 
 #### Category
