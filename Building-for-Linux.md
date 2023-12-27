@@ -145,6 +145,27 @@ To clean the build directory, run `scons` with the same configuration flags (see
 - Default: `yes`
 - Options: `yes` or `no`
 
+#### <ins>Debug Allocations</ins>
+
+- Description: Enable allocator debugging. Will slow down RCalc considerably.
+- Example: `scons debug_alloc=yes`
+- Default: `no`
+- Options: `yes` or `no`
+
+#### <ins>Tests Enabled</ins>
+
+- Description: Enable running tests from the command line.
+- Example: `scons tests_enabled=yes`
+- Default: `yes` when `target=debug`, `no` when `target=release`
+- Options: `yes` or `no`
+
+#### <ins>Use Coverage</ins>
+
+- Description: Compile with the needed flags to measure test coverage.
+- Example: `scons use_coverage=yes`
+- Default: `no`
+- Options: `yes` or `no`
+
 #### <ins>Use LLVM</ins>
 
 - Description: Use LLVM/Clang to build instead of GCC.

@@ -1,6 +1,6 @@
 # Operators
 
-as of RCalc version 1.2.0.dev.custom_build (a76454)
+as of RCalc version 1.3.1.stable.official (22e2b8)
 
 #### Abs
 
@@ -1259,12 +1259,12 @@ as of RCalc version 1.2.0.dev.custom_build (a76454)
 #### Abs
 
 - Example 1
-  - Parameters
+  - Parameter
     - 3
   - Output
     - 3
 - Example 2
-  - Parameters
+  - Parameter
     - -5
   - Output
     - 5
@@ -1291,7 +1291,7 @@ as of RCalc version 1.2.0.dev.custom_build (a76454)
 #### Cbrt
 
 - Example 1
-  - Parameters
+  - Parameter
     - 85
   - Output
     - 4.39683
@@ -1301,12 +1301,12 @@ as of RCalc version 1.2.0.dev.custom_build (a76454)
 #### Ceil
 
 - Example 1
-  - Parameters
+  - Parameter
     - 3.5
   - Output
     - 4
 - Example 2
-  - Parameters
+  - Parameter
     - -3.5
   - Output
     - -3
@@ -1390,7 +1390,7 @@ as of RCalc version 1.2.0.dev.custom_build (a76454)
 #### Cube
 
 - Example 1
-  - Parameters
+  - Parameter
     - 3
   - Output
     - 27
@@ -1417,7 +1417,7 @@ as of RCalc version 1.2.0.dev.custom_build (a76454)
 #### Exp
 
 - Example 1
-  - Parameters
+  - Parameter
     - 3
   - Output
     - 20.0855
@@ -1427,7 +1427,7 @@ as of RCalc version 1.2.0.dev.custom_build (a76454)
 #### Fact
 
 - Example 1
-  - Parameters
+  - Parameter
     - 3
   - Output
     - 6
@@ -1437,12 +1437,12 @@ as of RCalc version 1.2.0.dev.custom_build (a76454)
 #### Floor
 
 - Example 1
-  - Parameters
+  - Parameter
     - 3.5
   - Output
     - 3
 - Example 2
-  - Parameters
+  - Parameter
     - -3.5
   - Output
     - -4
@@ -1452,12 +1452,12 @@ as of RCalc version 1.2.0.dev.custom_build (a76454)
 #### Gamma
 
 - Example 1
-  - Parameters
+  - Parameter
     - 3.5
   - Output
     - 3
 - Example 2
-  - Parameters
+  - Parameter
     - -3.5
   - Output
     - 0
@@ -1467,7 +1467,7 @@ as of RCalc version 1.2.0.dev.custom_build (a76454)
 #### Ln
 
 - Example 1
-  - Parameters
+  - Parameter
     - 35
   - Output
     - 3.55535
@@ -1558,17 +1558,17 @@ as of RCalc version 1.2.0.dev.custom_build (a76454)
 #### Neg
 
 - Example 1
-  - Parameters
+  - Parameter
     - 3
   - Output
     - -3
 - Example 2
-  - Parameters
+  - Parameter
     - -5
   - Output
     - 5
 - Example 3
-  - Parameters
+  - Parameter
     - [1, 2]
   - Output
     - [-1, -2]
@@ -1606,12 +1606,12 @@ as of RCalc version 1.2.0.dev.custom_build (a76454)
 #### Round
 
 - Example 1
-  - Parameters
+  - Parameter
     - 3.5
   - Output
     - 4
 - Example 2
-  - Parameters
+  - Parameter
     - -3.5
   - Output
     - -4
@@ -1621,17 +1621,17 @@ as of RCalc version 1.2.0.dev.custom_build (a76454)
 #### Sign
 
 - Example 1
-  - Parameters
+  - Parameter
     - 3.5
   - Output
     - 1
 - Example 2
-  - Parameters
+  - Parameter
     - 0
   - Output
     - 0
 - Example 3
-  - Parameters
+  - Parameter
     - -3.5
   - Output
     - -1
@@ -1641,7 +1641,7 @@ as of RCalc version 1.2.0.dev.custom_build (a76454)
 #### Sqr
 
 - Example 1
-  - Parameters
+  - Parameter
     - 3
   - Output
     - 9
@@ -1651,7 +1651,7 @@ as of RCalc version 1.2.0.dev.custom_build (a76454)
 #### Sqrt
 
 - Example 1
-  - Parameters
+  - Parameter
     - 35
   - Output
     - 5.91608
@@ -1678,12 +1678,12 @@ as of RCalc version 1.2.0.dev.custom_build (a76454)
 #### Trunc
 
 - Example 1
-  - Parameters
+  - Parameter
     - 3.5
   - Output
     - 3
 - Example 2
-  - Parameters
+  - Parameter
     - -3.5
   - Output
     - -3
@@ -1740,7 +1740,7 @@ as of RCalc version 1.2.0.dev.custom_build (a76454)
 #### Not
 
 - Example 1
-  - Parameters
+  - Parameter
     - 0b1010
   - Output
     - 0b1111111111111111111111111111111111111111111111111111111111110101
@@ -1794,7 +1794,7 @@ as of RCalc version 1.2.0.dev.custom_build (a76454)
 #### Bin
 
 - Example 1
-  - Parameters
+  - Parameter
     - 42
   - Output
     - 0b101010
@@ -1804,7 +1804,7 @@ as of RCalc version 1.2.0.dev.custom_build (a76454)
 #### Dec
 
 - Example 1
-  - Parameters
+  - Parameter
     - 0b101010
   - Output
     - 42
@@ -1814,7 +1814,7 @@ as of RCalc version 1.2.0.dev.custom_build (a76454)
 #### Hex
 
 - Example 1
-  - Parameters
+  - Parameter
     - 42
   - Output
     - 0x2a
@@ -1824,7 +1824,7 @@ as of RCalc version 1.2.0.dev.custom_build (a76454)
 #### Oct
 
 - Example 1
-  - Parameters
+  - Parameter
     - 42
   - Output
     - 0o52
@@ -1845,7 +1845,7 @@ as of RCalc version 1.2.0.dev.custom_build (a76454)
 #### Det
 
 - Example 1
-  - Parameters
+  - Parameter
     - {[1, 2], [3, 4]}
   - Output
     - -2
@@ -1855,7 +1855,7 @@ as of RCalc version 1.2.0.dev.custom_build (a76454)
 #### IMat
 
 - Example 1
-  - Parameters
+  - Parameter
     - 2
   - Output
     - mat2([1, 0], [0, 1])
@@ -1865,7 +1865,7 @@ as of RCalc version 1.2.0.dev.custom_build (a76454)
 #### Inv
 
 - Example 1
-  - Parameters
+  - Parameter
     - {[1, 2], [3, 4]}
   - Output
     - mat2([-2, 1], [1.5, -0.5])
@@ -1892,12 +1892,12 @@ as of RCalc version 1.2.0.dev.custom_build (a76454)
 #### Rotmat
 
 - Example 1
-  - Parameters
+  - Parameter
     - 0.785398
   - Output
     - mat2([0.707107, -0.707107], [0.707107, 0.707107])
 - Example 2
-  - Parameters
+  - Parameter
     - [0.785398, 0, 2.35619]
   - Output
     - mat3([-0.707104, -0.500002, 0.500002], [0.70711, -0.499998, 0.499998], [-0, 0.707107, 0.707107])
@@ -1918,7 +1918,7 @@ as of RCalc version 1.2.0.dev.custom_build (a76454)
 #### Scalemat
 
 - Example 1
-  - Parameters
+  - Parameter
     - [3, 5]
   - Output
     - mat2([3, 0], [0, 5])
@@ -1928,7 +1928,7 @@ as of RCalc version 1.2.0.dev.custom_build (a76454)
 #### TPose
 
 - Example 1
-  - Parameters
+  - Parameter
     - {[1, 2], [3, 4]}
   - Output
     - mat2([1, 3], [2, 4])
@@ -1938,7 +1938,7 @@ as of RCalc version 1.2.0.dev.custom_build (a76454)
 #### Transmat
 
 - Example 1
-  - Parameters
+  - Parameter
     - [3, 5]
   - Output
     - mat3([1, 0, 3], [0, 1, 5], [0, 0, 1])
@@ -1948,7 +1948,7 @@ as of RCalc version 1.2.0.dev.custom_build (a76454)
 #### Range
 
 - Example 1
-  - Parameters
+  - Parameter
     - 3
   - Outputs
     - 0
@@ -1956,7 +1956,7 @@ as of RCalc version 1.2.0.dev.custom_build (a76454)
     - 2
     - 3
 - Example 2
-  - Parameters
+  - Parameter
     - 5
   - Outputs
     - 0
@@ -2064,7 +2064,7 @@ as of RCalc version 1.2.0.dev.custom_build (a76454)
 #### Acos
 
 - Example 1
-  - Parameters
+  - Parameter
     - 0.707107
   - Output
     - 0.785398
@@ -2074,7 +2074,7 @@ as of RCalc version 1.2.0.dev.custom_build (a76454)
 #### Acosh
 
 - Example 1
-  - Parameters
+  - Parameter
     - 1.32461
   - Output
     - 0.785399
@@ -2084,7 +2084,7 @@ as of RCalc version 1.2.0.dev.custom_build (a76454)
 #### Asin
 
 - Example 1
-  - Parameters
+  - Parameter
     - 0.707107
   - Output
     - 0.785398
@@ -2094,7 +2094,7 @@ as of RCalc version 1.2.0.dev.custom_build (a76454)
 #### Asinh
 
 - Example 1
-  - Parameters
+  - Parameter
     - 0.868671
   - Output
     - 0.785398
@@ -2104,7 +2104,7 @@ as of RCalc version 1.2.0.dev.custom_build (a76454)
 #### Atan
 
 - Example 1
-  - Parameters
+  - Parameter
     - 1
   - Output
     - 0.785398
@@ -2114,7 +2114,7 @@ as of RCalc version 1.2.0.dev.custom_build (a76454)
 #### Atanh
 
 - Example 1
-  - Parameters
+  - Parameter
     - 0.655794
   - Output
     - 0.785398
@@ -2124,7 +2124,7 @@ as of RCalc version 1.2.0.dev.custom_build (a76454)
 #### Cos
 
 - Example 1
-  - Parameters
+  - Parameter
     - 0.785398
   - Output
     - 0.707107
@@ -2134,7 +2134,7 @@ as of RCalc version 1.2.0.dev.custom_build (a76454)
 #### Cosh
 
 - Example 1
-  - Parameters
+  - Parameter
     - 0.785398
   - Output
     - 1.32461
@@ -2144,7 +2144,7 @@ as of RCalc version 1.2.0.dev.custom_build (a76454)
 #### Sin
 
 - Example 1
-  - Parameters
+  - Parameter
     - 0.785398
   - Output
     - 0.707107
@@ -2154,7 +2154,7 @@ as of RCalc version 1.2.0.dev.custom_build (a76454)
 #### Sinh
 
 - Example 1
-  - Parameters
+  - Parameter
     - 0.785398
   - Output
     - 0.868671
@@ -2164,7 +2164,7 @@ as of RCalc version 1.2.0.dev.custom_build (a76454)
 #### Tan
 
 - Example 1
-  - Parameters
+  - Parameter
     - 0.785398
   - Output
     - 1
@@ -2174,7 +2174,7 @@ as of RCalc version 1.2.0.dev.custom_build (a76454)
 #### Tanh
 
 - Example 1
-  - Parameters
+  - Parameter
     - 0.785398
   - Output
     - 0.655794
@@ -2206,7 +2206,7 @@ as of RCalc version 1.2.0.dev.custom_build (a76454)
 #### Len
 
 - Example 1
-  - Parameters
+  - Parameter
     - [1, 2]
   - Output
     - 2.23607
@@ -2216,7 +2216,7 @@ as of RCalc version 1.2.0.dev.custom_build (a76454)
 #### Lensqr
 
 - Example 1
-  - Parameters
+  - Parameter
     - [1, 2]
   - Output
     - 5
@@ -2226,7 +2226,7 @@ as of RCalc version 1.2.0.dev.custom_build (a76454)
 #### Norm
 
 - Example 1
-  - Parameters
+  - Parameter
     - [1, 2]
   - Output
     - [0.447214, 0.894427]
@@ -2236,7 +2236,7 @@ as of RCalc version 1.2.0.dev.custom_build (a76454)
 #### Rev
 
 - Example 1
-  - Parameters
+  - Parameter
     - [1, 2]
   - Output
     - [2, 1]
