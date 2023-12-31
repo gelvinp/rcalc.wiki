@@ -103,22 +103,14 @@ If you have not implemented any commands for the scope, then `CommandScope<>` wi
 
 #### <ins>Retrieve and activate the command scope</ins>
 
-In either your renderers constructor (recommended) or `init` function, retrieve and activate its command scope.
+In either your renderers constructor (recommended) or `init` function, retrieve its command scope. Then, **only in the `init` function or later**, activate the scope.
 
 To retrieve the command scope, include the `app/commands/commands.h` header and call `CommandMap<scope_name>::get_command_map()`, replacing `scope_name` with the name of your renderer (for example, `CommandMap<RendererTemplate>::get_command_map()`). This function will return a `CommandMap<scope_name>&`, which you should store in your renderer class. Because the return value is a reference, it's recommended to do this during the constructor.
 
-To activate the command scope, call `activate()` on the `CommandMap<scope_name>&` retrieved above.
+To activate the command scope, you must have access to the current `Application` instance's top-level command map. In the canonical `application` build type, you can include the `main/main.h` header, and call `Main::get_app().get_command_map()` for this purpose. Use this top-level param map as your argument to the `CommandMap<ScopeName>`'s `activate()` function, like so: `command_map.activate(Main::get_app().get_command_map());`
 
-A constructor that achieves both of these tasks could be the following:
-
-```c++
-RendererTemplate::RendererTemplate(SubmitTextCallback cb_submit_text) :
-    cb_submit_text(cb_submit_text),
-    command_map(CommandMap<RendererTemplate>::get_command_map())
-{
-    command_map.activate();
-}
-```
+> [!IMPORTANT]  
+> During your renderer's constructor, `Main::get_app()` will return an **invalid reference (nullptr)**. Only call `Main::get_app()` in your `init()` function or later.
 
 #### <ins>Use the command map to execute renderer commands</ins>
 
