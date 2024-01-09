@@ -123,13 +123,6 @@ To clean the build directory, run `scons` with the same configuration flags (see
 - Default: No path specified.
 - Options: A string path to where gperf is installed.
 
-#### <ins>Enable Terminal Clipboard</ins>
-
-- Description: Enables clipboard access in the terminal renderer. Has no effect when the Terminal renderer is disabled.
-- Example: `scons enable_terminal_clipboard=yes`
-- Default: `yes`
-- Options: `yes` or `no`
-
 #### <ins>Enable ImGui Renderer</ins>
 
 - Description: Enable the graphical ImGui renderer.
@@ -184,6 +177,13 @@ To clean the build directory, run `scons` with the same configuration flags (see
 - Description: Statically link against the vendored Freetype submodule, instead of dynamically linking against the system freetype2. Has no effect when the ImGui renderer is disabled.
 - Example: `scons builtin_freetype=yes`
 - Default: `no`
+- Options: `yes` or `no`
+
+#### <ins>Enable Terminal Clipboard</ins>
+
+- Description: (Only when the Terminal Renderer is enabled) Enables clipboard access in the terminal renderer. Must be disabled to build or run on a system with no display server.
+- Example: `scons enable_terminal_clipboard=yes`
+- Default: `yes`
 - Options: `yes` or `no`
 
 #### <ins>Compiler Settings</ins>
