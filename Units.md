@@ -1,6 +1,6 @@
 # Unit Families
 
-as of RCalc version 1.3.1.stable.official (22e2b8)
+as of RCalc version 1.4.0.stable.official (eddead)
 
 ## Angle Commands
 
@@ -50,7 +50,7 @@ Base type: Vec3
 
 -  Cartesian [X, Y, Z] (Usage: _cartxyz)
 -  Cylindrical [r, φ, z] (Usage: _cylindrical)
--  Spherical [r, φ, θ] (Usage: _spherical)
+-  Spherical [r, θ, φ] (Usage: _spherical)
 
 ## Length Commands
 

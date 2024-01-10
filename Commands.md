@@ -1,6 +1,6 @@
 # Commands
 
-as of RCalc version 1.3.1.stable.official (22e2b8)
+as of RCalc version 1.4.0.stable.official (eddead)
 
 ## Application Commands
 
@@ -32,6 +32,8 @@ as of RCalc version 1.3.1.stable.official (22e2b8)
   - Quits RCalc.
   - Alias: q
 
+- Settings
+  - Configure application settings.
 ## TerminalRenderer Commands
 
 - ClearHist
@@ -45,3 +47,6 @@ as of RCalc version 1.3.1.stable.official (22e2b8)
 - Quit
   - Quits RCalc.
   - Alias: q
+
+- Settings
+  - Configure application settings.

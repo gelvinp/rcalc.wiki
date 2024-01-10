@@ -1,6 +1,6 @@
 # Operators
 
-as of RCalc version 1.3.1.stable.official (22e2b8)
+as of RCalc version 1.4.0.stable.official (eddead)
 
 #### Abs
 
@@ -1294,7 +1294,7 @@ as of RCalc version 1.3.1.stable.official (22e2b8)
   - Parameter
     - 85
   - Output
-    - 4.39683
+    - 4.397
 
 [Go Back](#cbrt)
 
@@ -1362,14 +1362,14 @@ as of RCalc version 1.3.1.stable.official (22e2b8)
     - _f
     - _c
   - Output
-    - 25.5556
+    - 25.56
 - Example 2
   - Parameters
     - 68
     - _mi
     - _km
   - Output
-    - 109.435
+    - 109.4
 - Example 3
   - Parameters
     - 8
@@ -1383,7 +1383,7 @@ as of RCalc version 1.3.1.stable.official (22e2b8)
     - _rgb
     - _oklch
   - Output
-    - [0.835515, 0.0760359, 195.794]
+    - [8.355e-01, 0.076, 195.8]
 
 [Go Back](#convert)
 
@@ -1410,7 +1410,7 @@ as of RCalc version 1.3.1.stable.official (22e2b8)
     - [1, 2]
     - 3
   - Output
-    - [0.333333, 0.666667]
+    - [3.333e-01, 6.667e-01]
 
 [Go Back](#div)
 
@@ -1420,7 +1420,7 @@ as of RCalc version 1.3.1.stable.official (22e2b8)
   - Parameter
     - 3
   - Output
-    - 20.0855
+    - 20.09
 
 [Go Back](#exp)
 
@@ -1470,7 +1470,7 @@ as of RCalc version 1.3.1.stable.official (22e2b8)
   - Parameter
     - 35
   - Output
-    - 3.55535
+    - 3.555
 
 [Go Back](#ln)
 
@@ -1654,7 +1654,7 @@ as of RCalc version 1.3.1.stable.official (22e2b8)
   - Parameter
     - 35
   - Output
-    - 5.91608
+    - 5.916
 
 [Go Back](#sqrt)
 
@@ -1895,12 +1895,12 @@ as of RCalc version 1.3.1.stable.official (22e2b8)
   - Parameter
     - 0.785398
   - Output
-    - mat2([0.707107, -0.707107], [0.707107, 0.707107])
+    - mat2([7.071e-01, -0.7071], [7.071e-01, 7.071e-01])
 - Example 2
   - Parameter
     - [0.785398, 0, 2.35619]
   - Output
-    - mat3([-0.707104, -0.500002, 0.500002], [0.70711, -0.499998, 0.499998], [-0, 0.707107, 0.707107])
+    - mat3([-0.7071, -0.5, 0.5], [7.071e-01, -0.5, 0.5], [-0, 7.071e-01, 7.071e-01])
 
 [Go Back](#rotmat)
 
@@ -2016,7 +2016,7 @@ as of RCalc version 1.3.1.stable.official (22e2b8)
     - 3
     - 3
   - Output
-    - [2, 0.816497]
+    - [2, 8.165e-01]
 
 [Go Back](#normdist)
 
@@ -2031,7 +2031,7 @@ as of RCalc version 1.3.1.stable.official (22e2b8)
     - 0.1
     - 4
   - Output
-    - 14500.4
+    - 1.45e+04
 
 [Go Back](#npv)
 
@@ -2044,7 +2044,7 @@ as of RCalc version 1.3.1.stable.official (22e2b8)
     - 3
     - 3
   - Output
-    - 0.816497
+    - 8.165e-01
 
 [Go Back](#stddev)
 
@@ -2067,7 +2067,7 @@ as of RCalc version 1.3.1.stable.official (22e2b8)
   - Parameter
     - 0.707107
   - Output
-    - 0.785398
+    - 7.854e-01
 
 [Go Back](#acos)
 
@@ -2077,7 +2077,7 @@ as of RCalc version 1.3.1.stable.official (22e2b8)
   - Parameter
     - 1.32461
   - Output
-    - 0.785399
+    - 7.854e-01
 
 [Go Back](#acosh)
 
@@ -2087,7 +2087,7 @@ as of RCalc version 1.3.1.stable.official (22e2b8)
   - Parameter
     - 0.707107
   - Output
-    - 0.785398
+    - 7.854e-01
 
 [Go Back](#asin)
 
@@ -2097,7 +2097,7 @@ as of RCalc version 1.3.1.stable.official (22e2b8)
   - Parameter
     - 0.868671
   - Output
-    - 0.785398
+    - 7.854e-01
 
 [Go Back](#asinh)
 
@@ -2107,7 +2107,7 @@ as of RCalc version 1.3.1.stable.official (22e2b8)
   - Parameter
     - 1
   - Output
-    - 0.785398
+    - 7.854e-01
 
 [Go Back](#atan)
 
@@ -2117,7 +2117,7 @@ as of RCalc version 1.3.1.stable.official (22e2b8)
   - Parameter
     - 0.655794
   - Output
-    - 0.785398
+    - 7.854e-01
 
 [Go Back](#atanh)
 
@@ -2127,7 +2127,7 @@ as of RCalc version 1.3.1.stable.official (22e2b8)
   - Parameter
     - 0.785398
   - Output
-    - 0.707107
+    - 7.071e-01
 
 [Go Back](#cos)
 
@@ -2137,7 +2137,7 @@ as of RCalc version 1.3.1.stable.official (22e2b8)
   - Parameter
     - 0.785398
   - Output
-    - 1.32461
+    - 1.325
 
 [Go Back](#cosh)
 
@@ -2147,7 +2147,7 @@ as of RCalc version 1.3.1.stable.official (22e2b8)
   - Parameter
     - 0.785398
   - Output
-    - 0.707107
+    - 7.071e-01
 
 [Go Back](#sin)
 
@@ -2157,7 +2157,7 @@ as of RCalc version 1.3.1.stable.official (22e2b8)
   - Parameter
     - 0.785398
   - Output
-    - 0.868671
+    - 8.687e-01
 
 [Go Back](#sinh)
 
@@ -2177,7 +2177,7 @@ as of RCalc version 1.3.1.stable.official (22e2b8)
   - Parameter
     - 0.785398
   - Output
-    - 0.655794
+    - 6.558e-01
 
 [Go Back](#tanh)
 
@@ -2209,7 +2209,7 @@ as of RCalc version 1.3.1.stable.official (22e2b8)
   - Parameter
     - [1, 2]
   - Output
-    - 2.23607
+    - 2.236
 
 [Go Back](#len)
 
@@ -2229,7 +2229,7 @@ as of RCalc version 1.3.1.stable.official (22e2b8)
   - Parameter
     - [1, 2]
   - Output
-    - [0.447214, 0.894427]
+    - [4.472e-01, 8.944e-01]
 
 [Go Back](#norm)
 
