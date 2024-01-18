@@ -49,9 +49,15 @@ In the file `SCsub`, add any source files needed to the `env.app_sources` list. 
 
 In the file `renderer_template.cpp` (or whatever it has been renamed to), implement the following functions:
 
-#### <ins>RendererTemplate(SubmitTextCallback cb_submit_text)</ins>
+#### <ins>RendererTemplate()</ins>
 
-In your Renderer constructor, please keep it simple. Do not do anything that could throw an exception or fail, as you will have a separate `init` phase later. It's recommended to only initialize variables, as well as [retrieve and activate your command scope](#set-up-the-command-scope).
+In your Renderer constructor, please keep it simple. Do not do anything that could throw an exception or fail, as you will have a separate `init` phase later. It's recommended to only initialize variables, as well as [retrieve your command scope](#set-up-the-command-scope). In order for the `build_type=application` code-gen to work, your renderer must have a constructor which takes no arguments.
+
+#### <ins>void early_init(const AppConfig& config, SubmitTextCallback cb_submit_text)</ins>
+
+This is where your renderer should do its very early initialization, such as setting up logging and storing the *submit text* callback.
+
+The AppConfig struct contains information about whether the user has requested quiet, verbose, or standard logging, and whether they have specified a path to a logfile. Use this information to initialize your logging engine(s), then call `Logger::set_global_engine` to enable logging throughout the application. `ImGuiRenderer::early_init` is a good example as to how this works. Please note that the `build_type=application` entrypoint will ensure the global logging engine is cleaned up on exit.
 
 The `SubmitTextCallback` parameter is a `std::function` that takes a `std::string_view` parameter and returns void. This callback is your interface with the RCalc engine, use it to submit user input (and input on behalf of the user).
 
@@ -103,14 +109,11 @@ If you have not implemented any commands for the scope, then `CommandScope<>` wi
 
 #### <ins>Retrieve and activate the command scope</ins>
 
-In either your renderers constructor (recommended) or `init` function, retrieve its command scope. Then, **only in the `init` function or later**, activate the scope.
+In either your renderers constructor (recommended) or in an `init` function, retrieve its command scope. You can activate the scope directly in your constructor, or wait until an `init` function.
 
 To retrieve the command scope, include the `app/commands/commands.h` header and call `CommandMap<scope_name>::get_command_map()`, replacing `scope_name` with the name of your renderer (for example, `CommandMap<RendererTemplate>::get_command_map()`). This function will return a `CommandMap<scope_name>&`, which you should store in your renderer class. Because the return value is a reference, it's recommended to do this during the constructor.
 
 To activate the command scope, you must have access to the current `Application` instance's top-level command map. In the canonical `application` build type, you can include the `main/main.h` header, and call `Main::get_app().get_command_map()` for this purpose. Use this top-level param map as your argument to the `CommandMap<ScopeName>`'s `activate()` function, like so: `command_map.activate(Main::get_app().get_command_map());`
-
-> [!IMPORTANT]  
-> During your renderer's constructor, `Main::get_app()` will return an **invalid reference (nullptr)**. Only call `Main::get_app()` in your `init()` function or later.
 
 #### <ins>Use the command map to execute renderer commands</ins>
 
