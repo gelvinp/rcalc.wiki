@@ -2,14 +2,14 @@
 
 as of RCalc version 1.4.0.stable.official (eddead)
 
-## Angle Commands
+## Angle Units
 
 Base type: Real
 
 -  Radians (Usage: _rad)
 -  Degrees (Usage: _deg)
 
-## Area Commands
+## Area Units
 
 Base type: Real
 
@@ -17,7 +17,7 @@ Base type: Real
 -  Square Feet (Usage: _sqft)
 -  Square Kilometers (Usage: _sqkm)
 
-## Color3Comp Commands
+## Color3Comp Units
 
 Base type: Vec3
 
@@ -27,7 +27,7 @@ Base type: Vec3
 -  OKLab (Usage: _oklab)
 -  OKLCh (Usage: _oklch)
 
-## Color4Comp Commands
+## Color4Comp Units
 
 Base type: Vec4
 
@@ -37,14 +37,14 @@ Base type: Vec4
 -  OKLabA (Usage: _oklaba)
 -  OKLChA (Usage: _oklcha)
 
-## Coord2D Commands
+## Coord2D Units
 
 Base type: Vec2
 
 -  Cartesian [X, Y] (Usage: _cartxy)
 -  Polar [r, θ] (Usage: _polar)
 
-## Coord3D Commands
+## Coord3D Units
 
 Base type: Vec3
 
@@ -52,7 +52,7 @@ Base type: Vec3
 -  Cylindrical [r, φ, z] (Usage: _cylindrical)
 -  Spherical [r, θ, φ] (Usage: _spherical)
 
-## Length Commands
+## Length Units
 
 Base type: Real
 
@@ -66,7 +66,7 @@ Base type: Real
 -  Meters (Usage: _m)
 -  Kilometers (Usage: _km)
 
-## Mass Commands
+## Mass Units
 
 Base type: Real
 
@@ -80,7 +80,7 @@ Base type: Real
 -  Kilograms (Usage: _kg)
 -  Stones (Usage: _st)
 
-## Storage Commands
+## Storage Units
 
 Base type: Real
 
@@ -97,7 +97,7 @@ Base type: Real
 -  Petabytes (Usage: _pb)
 -  Pebibytes (Usage: _pib)
 
-## Temperature Commands
+## Temperature Units
 
 Base type: Real
 
@@ -105,7 +105,7 @@ Base type: Real
 -  Fahrenheit (Usage: _f)
 -  Kelvin (Usage: _k)
 
-## Time Commands
+## Time Units
 
 Base type: Real
 
@@ -119,7 +119,7 @@ Base type: Real
 -  Weeks (Usage: _week)
 -  Julian Year (Usage: _yr)
 
-## Volume Commands
+## Volume Units
 
 Base type: Real
 
