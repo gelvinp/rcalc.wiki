@@ -1,6 +1,6 @@
 # Commands
 
-as of RCalc version 1.4.0.stable.official (eddead)
+as of RCalc version 2.0.0.stable.official (cb2edf)
 
 ## Application Commands
 

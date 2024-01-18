@@ -1,6 +1,6 @@
 # Operators
 
-as of RCalc version 1.4.0.stable.official (eddead)
+as of RCalc version 2.0.0.stable.official (cb2edf)
 
 #### Abs
 
@@ -67,6 +67,12 @@ as of RCalc version 1.4.0.stable.official (eddead)
 - Calculates the nearest integer not greater than the given value.
 - [Accepts 1 argument](#floor-1)
 - [Examples](#floor-2)
+
+#### Frac
+
+- Calculates the fractional component with the same sign as arg0.
+- [Accepts 1 argument](#frac-1)
+- [Examples](#frac-2)
 
 #### Gamma
 
@@ -276,7 +282,7 @@ as of RCalc version 1.4.0.stable.official (eddead)
 
 #### Det
 
-- Calculates the determinant matrix of arg0
+- Calculates the determinant of arg0
 - [Accepts 1 argument](#det-1)
 - [Examples](#det-2)
 
@@ -332,7 +338,7 @@ as of RCalc version 1.4.0.stable.official (eddead)
 
 #### Range
 
-- Generates a range of numbers from 0 to arg0.
+- Generates a range of numbers from 0 to arg0 when arg0 is positive, and from 1 to +arg0 when arg0 is negative.
 - [Accepts 1 argument](#range-1)
 - [Examples](#range-2)
 
@@ -350,6 +356,12 @@ as of RCalc version 1.4.0.stable.official (eddead)
 - [Accepts 1 argument](#max-1)
 - [Examples](#max-2)
 
+#### Median
+
+- Calculate the median value of the top arg0 values on the stack.
+- [Accepts 1 argument](#median-1)
+- [Examples](#median-2)
+
 #### Min
 
 - Calculate the minimum of the top arg0 values on the stack.
@@ -358,7 +370,7 @@ as of RCalc version 1.4.0.stable.official (eddead)
 
 #### NormDist
 
-- Calculate the [average, standard deviation] of the top arg0 values on the stack.
+- Calculate the [average, population standard deviation] of the top arg0 values on the stack.
 - [Accepts 1 argument](#normdist-1)
 - [Examples](#normdist-2)
 
@@ -368,9 +380,21 @@ as of RCalc version 1.4.0.stable.official (eddead)
 - [Accepts 2 arguments](#npv-1)
 - [Examples](#npv-2)
 
+#### SampNormDist
+
+- Calculate the [average, sample standard deviation] of the top arg0 values on the stack.
+- [Accepts 1 argument](#sampnormdist-1)
+- [Examples](#sampnormdist-2)
+
+#### SampStdDev
+
+- Calculate the sample standard deviation of the top arg0 values on the stack.
+- [Accepts 1 argument](#sampstddev-1)
+- [Examples](#sampstddev-2)
+
 #### StdDev
 
-- Calculate the standard deviation of the top arg0 values on the stack.
+- Calculate the population standard deviation of the top arg0 values on the stack.
 - [Accepts 1 argument](#stddev-1)
 - [Examples](#stddev-2)
 
@@ -529,9 +553,7 @@ as of RCalc version 1.4.0.stable.official (eddead)
 
 #### Ceil
 
-  - Int
-  - or BigInt
-  - or Real
+  - Real
   - [Go Back](#ceil)
 
 #### Concat
@@ -573,6 +595,7 @@ as of RCalc version 1.4.0.stable.official (eddead)
 #### Cube
 
   - Int
+  - or BigInt
   - or Real
   - [Go Back](#cube)
 
@@ -635,19 +658,23 @@ as of RCalc version 1.4.0.stable.official (eddead)
 #### Fact
 
   - Int
-  - or BigInt
   - [Go Back](#fact)
 
 #### Floor
 
-  - Int
-  - or BigInt
-  - or Real
+  - Real
   - [Go Back](#floor)
+
+#### Frac
+
+  - Real
+  - [Go Back](#frac)
 
 #### Gamma
 
-  - Real
+  - Int
+  - or BigInt
+  - or Real
   - [Go Back](#gamma)
 
 #### Ln
@@ -762,6 +789,8 @@ as of RCalc version 1.4.0.stable.official (eddead)
   - or BigInt
   - or Real
   - or Vec2
+  - or Vec3
+  - or Vec4
   - [Go Back](#neg)
 
 #### Pow
@@ -781,15 +810,18 @@ as of RCalc version 1.4.0.stable.official (eddead)
 
   - Int, Int
   - or Int, BigInt
+  - or Int, Real
   - or BigInt, Int
   - or BigInt, BigInt
+  - or BigInt, Real
+  - or Real, Int
+  - or Real, BigInt
+  - or Real, Real
   - [Go Back](#quot)
 
 #### Round
 
-  - Int
-  - or BigInt
-  - or Real
+  - Real
   - [Go Back](#round)
 
 #### Sign
@@ -802,6 +834,7 @@ as of RCalc version 1.4.0.stable.official (eddead)
 #### Sqr
 
   - Int
+  - or BigInt
   - or Real
   - [Go Back](#sqr)
 
@@ -833,9 +866,7 @@ as of RCalc version 1.4.0.stable.official (eddead)
 
 #### Trunc
 
-  - Int
-  - or BigInt
-  - or Real
+  - Real
   - [Go Back](#trunc)
 
 #### Vec2
@@ -1103,6 +1134,11 @@ as of RCalc version 1.4.0.stable.official (eddead)
   - Int
   - [Go Back](#max)
 
+#### Median
+
+  - Int
+  - [Go Back](#median)
+
 #### Min
 
   - Int
@@ -1119,6 +1155,16 @@ as of RCalc version 1.4.0.stable.official (eddead)
   - or BigInt, Int
   - or Real, Int
   - [Go Back](#npv)
+
+#### SampNormDist
+
+  - Int
+  - [Go Back](#sampnormdist)
+
+#### SampStdDev
+
+  - Int
+  - [Go Back](#sampstddev)
 
 #### StdDev
 
@@ -1383,7 +1429,7 @@ as of RCalc version 1.4.0.stable.official (eddead)
     - _rgb
     - _oklch
   - Output
-    - [8.355e-01, 0.076, 195.8]
+    - [0.8355, 0.076, 195.8]
 
 [Go Back](#convert)
 
@@ -1410,7 +1456,7 @@ as of RCalc version 1.4.0.stable.official (eddead)
     - [1, 2]
     - 3
   - Output
-    - [3.333e-01, 6.667e-01]
+    - [0.3333, 0.6667]
 
 [Go Back](#div)
 
@@ -1449,18 +1495,33 @@ as of RCalc version 1.4.0.stable.official (eddead)
 
 [Go Back](#floor)
 
+#### Frac
+
+- Example 1
+  - Parameter
+    - 3.5
+  - Output
+    - 0.5
+- Example 2
+  - Parameter
+    - -3.5
+  - Output
+    - -0.5
+
+[Go Back](#frac)
+
 #### Gamma
 
 - Example 1
   - Parameter
     - 3.5
   - Output
-    - 3
+    - 3.323
 - Example 2
   - Parameter
     - -3.5
   - Output
-    - 0
+    - 0.2701
 
 [Go Back](#gamma)
 
@@ -1492,7 +1553,7 @@ as of RCalc version 1.4.0.stable.official (eddead)
     - [1, 2]
     - [3, 4]
   - Output
-    - mat2([1, 2], [3, 4])
+    - {[1, 2], [3, 4]}
 
 [Go Back](#mat2)
 
@@ -1504,7 +1565,7 @@ as of RCalc version 1.4.0.stable.official (eddead)
     - [4, 5, 6]
     - [7, 8, 9]
   - Output
-    - mat3([1, 2, 3], [4, 5, 6], [7, 8, 9])
+    - {[1, 2, 3], [4, 5, 6], [7, 8, 9]}
 
 [Go Back](#mat3)
 
@@ -1517,7 +1578,7 @@ as of RCalc version 1.4.0.stable.official (eddead)
     - [9, 10, 11, 12]
     - [13, 14, 15, 16]
   - Output
-    - mat4([1, 2, 3, 4], [5, 6, 7, 8], [9, 10, 11, 12], [13, 14, 15, 16])
+    - {[1, 2, 3, 4], [5, 6, 7, 8], [9, 10, 11, 12], [13, 14, 15, 16]}
 
 [Go Back](#mat4)
 
@@ -1569,9 +1630,9 @@ as of RCalc version 1.4.0.stable.official (eddead)
     - 5
 - Example 3
   - Parameter
-    - [1, 2]
+    - [1, 2, 3]
   - Output
-    - [-1, -2]
+    - [-1, -2, -3]
 
 [Go Back](#neg)
 
@@ -1743,7 +1804,7 @@ as of RCalc version 1.4.0.stable.official (eddead)
   - Parameter
     - 0b1010
   - Output
-    - 0b1111111111111111111111111111111111111111111111111111111111110101
+    - 0b101
 
 [Go Back](#not)
 
@@ -1858,7 +1919,7 @@ as of RCalc version 1.4.0.stable.official (eddead)
   - Parameter
     - 2
   - Output
-    - mat2([1, 0], [0, 1])
+    - {[1, 0], [0, 1]}
 
 [Go Back](#imat)
 
@@ -1868,7 +1929,7 @@ as of RCalc version 1.4.0.stable.official (eddead)
   - Parameter
     - {[1, 2], [3, 4]}
   - Output
-    - mat2([-2, 1], [1.5, -0.5])
+    - {[-2, 1], [1.5, -0.5]}
 
 [Go Back](#inv)
 
@@ -1879,13 +1940,13 @@ as of RCalc version 1.4.0.stable.official (eddead)
     - {[1, 2], [3, 4]}
     - 3
   - Output
-    - mat3([1, 2, 0], [3, 4, 0], [0, 0, 1])
+    - {[1, 2, 0], [3, 4, 0], [0, 0, 1]}
 - Example 2
   - Parameters
     - {[1, 2, 3], [4, 5, 6], [7, 8, 9]}
     - 2
   - Output
-    - mat2([1, 2], [4, 5])
+    - {[1, 2], [4, 5]}
 
 [Go Back](#resize)
 
@@ -1895,12 +1956,12 @@ as of RCalc version 1.4.0.stable.official (eddead)
   - Parameter
     - 0.785398
   - Output
-    - mat2([7.071e-01, -0.7071], [7.071e-01, 7.071e-01])
+    - {[0.7071, -0.7071], [0.7071, 0.7071]}
 - Example 2
   - Parameter
     - [0.785398, 0, 2.35619]
   - Output
-    - mat3([-0.7071, -0.5, 0.5], [7.071e-01, -0.5, 0.5], [-0, 7.071e-01, 7.071e-01])
+    - {[-0.7071, -0.5, 0.5], [0.7071, -0.5, 0.5], [-0, 0.7071, 0.7071]}
 
 [Go Back](#rotmat)
 
@@ -1921,7 +1982,7 @@ as of RCalc version 1.4.0.stable.official (eddead)
   - Parameter
     - [3, 5]
   - Output
-    - mat2([3, 0], [0, 5])
+    - {[3, 0], [0, 5]}
 
 [Go Back](#scalemat)
 
@@ -1931,7 +1992,7 @@ as of RCalc version 1.4.0.stable.official (eddead)
   - Parameter
     - {[1, 2], [3, 4]}
   - Output
-    - mat2([1, 3], [2, 4])
+    - {[1, 3], [2, 4]}
 
 [Go Back](#tpose)
 
@@ -1941,7 +2002,7 @@ as of RCalc version 1.4.0.stable.official (eddead)
   - Parameter
     - [3, 5]
   - Output
-    - mat3([1, 0, 3], [0, 1, 5], [0, 0, 1])
+    - {[1, 0, 3], [0, 1, 5], [0, 0, 1]}
 
 [Go Back](#transmat)
 
@@ -1994,6 +2055,19 @@ as of RCalc version 1.4.0.stable.official (eddead)
 
 [Go Back](#max)
 
+#### Median
+
+- Example 1
+  - Parameters
+    - 1
+    - 2
+    - 3
+    - 3
+  - Output
+    - 2
+
+[Go Back](#median)
+
 #### Min
 
 - Example 1
@@ -2016,7 +2090,7 @@ as of RCalc version 1.4.0.stable.official (eddead)
     - 3
     - 3
   - Output
-    - [2, 8.165e-01]
+    - [2, 0.8165]
 
 [Go Back](#normdist)
 
@@ -2035,6 +2109,32 @@ as of RCalc version 1.4.0.stable.official (eddead)
 
 [Go Back](#npv)
 
+#### SampNormDist
+
+- Example 1
+  - Parameters
+    - 1
+    - 2
+    - 3
+    - 3
+  - Output
+    - [2, 1]
+
+[Go Back](#sampnormdist)
+
+#### SampStdDev
+
+- Example 1
+  - Parameters
+    - 1
+    - 2
+    - 3
+    - 3
+  - Output
+    - 1
+
+[Go Back](#sampstddev)
+
 #### StdDev
 
 - Example 1
@@ -2044,7 +2144,7 @@ as of RCalc version 1.4.0.stable.official (eddead)
     - 3
     - 3
   - Output
-    - 8.165e-01
+    - 0.8165
 
 [Go Back](#stddev)
 
@@ -2067,7 +2167,7 @@ as of RCalc version 1.4.0.stable.official (eddead)
   - Parameter
     - 0.707107
   - Output
-    - 7.854e-01
+    - 0.7854
 
 [Go Back](#acos)
 
@@ -2077,7 +2177,7 @@ as of RCalc version 1.4.0.stable.official (eddead)
   - Parameter
     - 1.32461
   - Output
-    - 7.854e-01
+    - 0.7854
 
 [Go Back](#acosh)
 
@@ -2087,7 +2187,7 @@ as of RCalc version 1.4.0.stable.official (eddead)
   - Parameter
     - 0.707107
   - Output
-    - 7.854e-01
+    - 0.7854
 
 [Go Back](#asin)
 
@@ -2097,7 +2197,7 @@ as of RCalc version 1.4.0.stable.official (eddead)
   - Parameter
     - 0.868671
   - Output
-    - 7.854e-01
+    - 0.7854
 
 [Go Back](#asinh)
 
@@ -2107,7 +2207,7 @@ as of RCalc version 1.4.0.stable.official (eddead)
   - Parameter
     - 1
   - Output
-    - 7.854e-01
+    - 0.7854
 
 [Go Back](#atan)
 
@@ -2117,7 +2217,7 @@ as of RCalc version 1.4.0.stable.official (eddead)
   - Parameter
     - 0.655794
   - Output
-    - 7.854e-01
+    - 0.7854
 
 [Go Back](#atanh)
 
@@ -2127,7 +2227,7 @@ as of RCalc version 1.4.0.stable.official (eddead)
   - Parameter
     - 0.785398
   - Output
-    - 7.071e-01
+    - 0.7071
 
 [Go Back](#cos)
 
@@ -2147,7 +2247,7 @@ as of RCalc version 1.4.0.stable.official (eddead)
   - Parameter
     - 0.785398
   - Output
-    - 7.071e-01
+    - 0.7071
 
 [Go Back](#sin)
 
@@ -2157,7 +2257,7 @@ as of RCalc version 1.4.0.stable.official (eddead)
   - Parameter
     - 0.785398
   - Output
-    - 8.687e-01
+    - 0.8687
 
 [Go Back](#sinh)
 
@@ -2177,7 +2277,7 @@ as of RCalc version 1.4.0.stable.official (eddead)
   - Parameter
     - 0.785398
   - Output
-    - 6.558e-01
+    - 0.6558
 
 [Go Back](#tanh)
 
@@ -2229,7 +2329,7 @@ as of RCalc version 1.4.0.stable.official (eddead)
   - Parameter
     - [1, 2]
   - Output
-    - [4.472e-01, 8.944e-01]
+    - [0.4472, 0.8944]
 
 [Go Back](#norm)
 
