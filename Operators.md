@@ -1,6 +1,6 @@
 # Operators
 
-as of RCalc version 2.0.0.stable.official (cb2edf)
+as of RCalc version 2.0.1.stable.official (8897a6)
 
 #### Abs
 
