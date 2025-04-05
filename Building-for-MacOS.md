@@ -19,6 +19,13 @@ The following dependencies are required when the ImGui renderer is enabled:
 To get started building RCalc, you can simply open a terminal in the project root, and run `scons`. This will create a debug build with all renderers enabled.
 
 
+## Using OSXCross
+
+RCalc can be cross-compiled for MacOS from a linux host by using [OSXCross](https://github.com/tpoechtrager/osxcross). Clone the OSXCross repo and follow its setup instructions, then set the `OSXCROSS_ROOT` environment variable to the repo directory.
+
+If needed, set the [osx_cross](#osxcross-sdk) build option as appropriate.
+
+
 ### Customizing the build
 
 You can customize how RCalc is built by passing flags to SCons in one of three ways. To see a list of what options SCons will recognize, and what the default/accepted values are, you can run `scons --help`
@@ -185,6 +192,22 @@ To clean the build directory, run `scons` with the same configuration flags (see
 - Example: `scons enable_terminal_clipboard=yes`
 - Default: `yes`
 - Options: `yes` or `no`
+
+#### <ins>Use LTO</ins>
+
+- Description: Use link time optimization.
+- Example: `scons use_lto=yes`
+- Default: `default`
+  - Enables LTO for release builds, and disables for debug builds.
+  - LTO is always disabled when building with osxroot. This option only affects native MacOS builds.
+- Options: `default`, `yes` or `no`
+
+#### <ins>OSXCross SDK</ins>
+
+- Description: OSXCross SDK version. (This only matters if you are using OSXCross to cross-compile for MacOS from a linux host.)
+- Example: `scons osxcross_sdk=darwin24.4`
+- Default: `darwin24.4`
+- Options: Use the darwin version appropriate for your OSXCross toolchain.
 
 #### <ins>Compiler Settings</ins>
 

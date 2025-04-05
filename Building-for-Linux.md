@@ -202,6 +202,14 @@ To clean the build directory, run `scons` with the same configuration flags (see
 - Default: `yes`
 - Options: `yes` or `no`
 
+#### <ins>Use LTO</ins>
+
+- Description: Use link time optimization.
+- Example: `scons use_lto=yes`
+- Default: `default`:
+  - Enables LTO for release builds, and disables for debug builds.
+- Options: `default`, `yes` or `no`
+
 #### <ins>Compiler Settings</ins>
 
 The options:

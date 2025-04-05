@@ -1,23 +1,30 @@
 # Commands
 
-as of RCalc version 2.0.1.stable.official (8897a6)
+as of RCalc version 2.1.0.stable.official (4e16bc)
 
 ## Application Commands
 
 - Clear
   - Clears the stack.
+- ClearVars
+  - Clears all stored variables.
 - Count
   - Pushes the current stack size onto the stack.
 - Dup
   - Duplicates the top element from the stack.
+- Load
+  - Loads the value stored in the identifier arg0.
 - Pop
   - Removes the top element from the stack.
+- Store
+  - Store the value arg0 in the identifier arg1.
 - Swap
   - Swaps the top two elements from the stack.
 - Type
   - Interrogate the type of the top-most value on the stack.
 - Undo
   - Return the stack to its state before the previous action.
+
 ## ImGuiRenderer Commands
 
 - ClearHist
@@ -31,9 +38,11 @@ as of RCalc version 2.0.1.stable.official (8897a6)
 - Quit
   - Quits RCalc.
   - Alias: q
-
 - Settings
   - Configure application settings.
+- Variables
+  - Displays the variables list.
+
 ## TerminalRenderer Commands
 
 - ClearHist
@@ -47,6 +56,7 @@ as of RCalc version 2.0.1.stable.official (8897a6)
 - Quit
   - Quits RCalc.
   - Alias: q
-
 - Settings
   - Configure application settings.
+- Variables
+  - Displays the variables list.
