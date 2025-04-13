@@ -1,6 +1,6 @@
 # Commands
 
-as of RCalc version 2.1.0.stable.official (4e16bc)
+as of RCalc version 2.1.1.stable.official (548cee)
 
 ## Application Commands
 
